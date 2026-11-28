@@ -103,6 +103,9 @@ if (!currentYear || !lastModified || !menuToggle || !primaryNav || !templeGrid |
             image.src = temple.imageUrl;
             image.alt = temple.templeName;
             image.loading = "lazy";
+            image.width = 400;
+            image.height = 267;
+            image.decoding = "async";
 
             const name = document.createElement("h2");
             name.textContent = temple.templeName;
