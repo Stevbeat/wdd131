@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find starter farm resources and save a farming topic request with AgriForward Ghana.">
+    <title>Farm Resources | AgriForward Ghana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a class="brand" href="index.html"><span>AgriForward <span class="brand-country">Ghana</span></span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">Menu</button>
+            <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+                <ul><li><a href="index.html">Home</a></li><li><a href="guides.html">Guides</a></li><li><a href="resources.html" aria-current="page">Resources</a></li></ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content">
+        <header class="page-hero">
+            <div class="container"><p class="section-label">Planning tools</p><h1>Turn knowledge into action.</h1><p>Use these starting points to build a practical plan for the next stage of your farm.</p></div>
+        </header>
+        <section class="section">
+            <div class="container form-layout">
+                <div>
+                    <p class="section-label">Starter resources</p>
+                    <div class="resource-grid">
+                        <article class="resource-card"><h3>Seasonal checklist</h3><p>Prepare before each planting cycle.</p><ul><li>Mark planting dates</li><li>Check equipment</li><li>Store seeds safely</li></ul></article>
+                        <article class="resource-card"><h3>Farm cost tracker</h3><p>Record simple costs and harvest income.</p><ul><li>Seeds and fertilizer</li><li>Labor and transport</li><li>Sales and expenses</li></ul></article>
+                    </div>
+                </div>
+                <div class="form-card">
+                    <p class="section-label">Resource request</p>
+                    <h2>Which topic should we prioritize?</h2>
+                    <form id="resource-form">
+                        <label for="name">Your name</label>
+                        <input id="name" name="name" type="text" autocomplete="name" required minlength="2">
+                        <label for="topic">Topic</label>
+                        <select id="topic" name="topic" required>
+                            <option value="Soil and crops">Soil and crops</option>
+                            <option value="Water and irrigation">Water and irrigation</option>
+                            <option value="Livestock and tools">Livestock and tools</option>
+                            <option value="Farm business">Farm business</option>
+                        </select>
+                        <label for="details">What would you like help with?</label>
+                        <textarea id="details" name="details" placeholder="Example: Finding an affordable irrigation setup"></textarea>
+                        <button class="button" type="submit">Save my request</button>
+                        <p class="form-status" id="form-status" role="status"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-grid"><div><strong>AgriForward Ghana</strong><p>&copy; 2026 · Practical knowledge for a thriving farm.</p></div><nav class="footer-links" aria-label="Footer navigation"><a href="references.html">References</a></nav></div></footer>
+</body>
+</html>
