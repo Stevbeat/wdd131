@@ -12,23 +12,23 @@ const topics = [
     {
         name: "Soil and Crops",
         category: "soil",
-        image: "images/soil-crops.webp",
-        alt: "Vegetables growing in healthy soil",
+        image: "images/soil-crops-360.webp",
+        alt: "Fresh harvested vegetables at a market",
         summary: "Prepare the land, improve fertility, and choose practical crop practices.",
         tips: ["Test soil texture and drainage", "Add compost before planting", "Rotate crops each season"]
     },
     {
         name: "Water and Irrigation",
         category: "water",
-        image: "images/irrigation.jpg",
-        alt: "A drip irrigation system watering banana plants",
+        image: "images/irrigation-330.webp",
+        alt: "Sprinkler irrigation watering rows of crops",
         summary: "Protect water while keeping maize, vegetables, and other crops productive.",
         tips: ["Water early in the morning", "Mulch exposed soil", "Inspect drip lines weekly"]
     },
     {
         name: "Livestock and Tools",
         category: "business",
-        image: "images/farming-tools.jpg",
+        image: "images/livestock-330.webp",
         alt: "Cattle grazing near a farm barn",
         summary: "Manage small livestock and select useful tools for a growing farm.",
         tips: ["Keep feed and water clean", "Maintain tools after use", "Plan costs before purchase"]

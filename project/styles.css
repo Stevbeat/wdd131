@@ -10,6 +10,22 @@
     --line: #dce2d5;
 }
 
+@font-face {
+    font-family: "DM Sans";
+    src: url("fonts/dm-sans-latin.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url("fonts/montserrat-latin.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 600 700;
+    font-display: swap;
+}
+
 * { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
